@@ -12,9 +12,9 @@ This app reproduces a bug in the searchable `belongs_to` picker from `avo-advanc
 ## Setup
 
 1. Set the gem server token: `bundle config set --global https://packager.dev/avo-hq/ <token>`.
-2. Install the gems: `bundle install`.
-3. Create the database and the users: `bin/rails db:prepare db:seed`.
-4. Start the server with a license key: `AVO_LICENSE_KEY=<key> bin/rails server`.
+2. Run the setup with a license key: `AVO_LICENSE_KEY=<key> bin/setup`.
+
+`bin/setup` installs the gems, creates the SQLite database, adds the users, and starts the server.
 
 ## Steps
 
